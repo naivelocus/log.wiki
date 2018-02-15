@@ -1,13 +1,28 @@
 ## 3
 
 - [ ] feng18 ⠶ [evol-couplings](https://doi.org/10.1021/acs.jpcb.7b07529)
-  - via [`tw`](https://mobile.twitter.com/ShuklaGroup/status/959479432271597568)
+  - [`tw`](https://twitter.com/ShuklaGroup/status/959479432271597568)
 - [ ] guo18 ⠶ [poly-ga-proteasome](https://doi.org/10.1016/j.cell.2017.12.030)
 
 ## 12
 
-- [ ] https://www.nature.com/articles/s41467-018-02866-0
+- [ ] hayashi18 ⠶ [Single-cell full-length total RNA sequencing uncovers dynamics of recursive splicing and enhancer RNAs](https://www.nature.com/articles/s41467-018-02866-0)
 
 ## 13
 
-- [ ] http://journals.sagepub.com/doi/abs/10.1177/2167702617747074
+- [ ] al-mosaiwi18 ⠶ [In an Absolute State: Elevated Use of Absolutist Words Is a Marker Specific to Anxiety, Depression, and Suicidal Ideation](http://journals.sagepub.com/doi/abs/10.1177/2167702617747074)
+
+## 15
+
+- [ ] genna18 ⠶ [A Strategically Located Arg/Lys Residue Promotes Correct Base Paring During Nucleic Acid Biosynthesis in Polymerases](https://doi.org/10.1021/jacs.7b12446)
+  - [`tw`](https://twitter.com/devivo_marco/status/964241569225330689)
+- [ ] baumann18 ⠶ [GFZF, a Glutathione S-Transferase Protein Implicated in Cell Cycle Regulation and Hybrid Inviability, Is a Transcriptional Coactivator](https://doi.org/10.1128/MCB.00476-17)
+  - [`tw`](https://twitter.com/YSPTSPS/status/963256137943535621)
+    - [`auth`](@doug_baumann58)
+
+<!--
+
+- [ ] ⠶ [](https://doi.org/)
+  - [`tw`](..)
+
+-->
