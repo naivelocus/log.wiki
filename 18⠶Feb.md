@@ -19,6 +19,7 @@
 - [ ] baumann18 ⠶ [GFZF, a Glutathione S-Transferase Protein Implicated in Cell Cycle Regulation and Hybrid Inviability, Is a Transcriptional Coactivator](https://doi.org/10.1128/MCB.00476-17)
   - [`tw`](https://twitter.com/YSPTSPS/status/963256137943535621)
     - [`auth`](@doug_baumann58)
+- [ ] alquraishi18 ⠶ [End-to-end differentiable learning of protein structure](https://www.biorxiv.org/content/early/2018/02/14/265231)
 
 <!--
 
