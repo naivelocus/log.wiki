@@ -21,6 +21,14 @@
     - [`auth`](@doug_baumann58)
 - [ ] alquraishi18 ⠶ [End-to-end differentiable learning of protein structure](https://www.biorxiv.org/content/early/2018/02/14/265231)
 
+- https://mobile.twitter.com/NatureMicrobiol/status/966034541944168451
+- https://mobile.twitter.com/KGoepfrich/status/966242390704082945
+- https://mobile.twitter.com/datamolecules/status/965619613252820992
+- https://mobile.twitter.com/KettingLab/status/966259334131970048
+- https://mobile.twitter.com/EricTopol/status/965674406713307136
+- http://science.sciencemag.org/content/early/2018/02/14/science.aar5169
+- http://science.sciencemag.org/content/355/6329/1090
+
 <!--
 
 - [ ] ⠶ [](https://doi.org/)
