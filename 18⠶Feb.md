@@ -20,7 +20,7 @@
   - [`tw`](https://twitter.com/YSPTSPS/status/963256137943535621)
     - [`auth`](@doug_baumann58)
 - [ ] alquraishi18 ⠶ [End-to-end differentiable learning of protein structure](https://www.biorxiv.org/content/early/2018/02/14/265231)
-
+- https://www.biorxiv.org/content/early/2018/02/16/263657
 - https://mobile.twitter.com/NatureMicrobiol/status/966034541944168451
 - https://mobile.twitter.com/KGoepfrich/status/966242390704082945
 - https://mobile.twitter.com/datamolecules/status/965619613252820992
